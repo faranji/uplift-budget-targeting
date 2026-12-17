@@ -4,16 +4,20 @@ __pycache__/
 *.egg-info/
 .venv/
 venv/
+.inci/
 .env
 
 # Jupyter
 .ipynb_checkpoints/
 
-# Data (download with sklift.datasets, do not commit)
-data/
+# Data: download it separately (see README). "/data" also matches a symlink to a folder
+# outside the repository (a trailing slash would only match a real folder).
+/data
 *.csv
 *.csv.gz
 *.parquet
+# ...but keep the small result tables
+!reports/tables/*.csv
 
 # Optuna studies and local experiment output
 *.db
