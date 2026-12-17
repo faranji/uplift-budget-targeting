@@ -1,0 +1,47 @@
+{
+  "s_learner_lr": {
+    "C": 0.0007530793765394736
+  },
+  "x_learner_lr": {
+    "C": 0.0005951469232217754,
+    "alpha": 975.7242389750096
+  },
+  "class_transform_lr": {
+    "C": 0.0004191305740774604
+  },
+  "two_model_lr": {
+    "C": 0.0021163061219534483
+  },
+  "x_learner_gb": {
+    "learning_rate": 0.016605138682191566,
+    "max_iter": 293,
+    "max_leaf_nodes": 12,
+    "min_samples_leaf": 230,
+    "l2_regularization": 5.3599577657717905
+  },
+  "s_learner_gb": {
+    "learning_rate": 0.11265466963346032,
+    "max_iter": 126,
+    "max_leaf_nodes": 6,
+    "min_samples_leaf": 387,
+    "l2_regularization": 0.057624872164786005
+  },
+  "uplift_forest": {
+    "max_depth": 5,
+    "min_samples_leaf": 893
+  },
+  "two_model_gb": {
+    "learning_rate": 0.06172115948107071,
+    "max_iter": 92,
+    "max_leaf_nodes": 5,
+    "min_samples_leaf": 858,
+    "l2_regularization": 7.286653737491043
+  },
+  "class_transform_gb": {
+    "learning_rate": 0.014413697528610409,
+    "max_iter": 174,
+    "max_leaf_nodes": 4,
+    "min_samples_leaf": 762,
+    "l2_regularization": 0.010842262717330166
+  }
+}
