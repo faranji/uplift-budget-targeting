@@ -186,7 +186,9 @@ Same list and numbering as in the thesis.
 - [12] Sun, Z. and Yang, H., et al., (2024), “End-to-end cost-effective incentive recommendation under budget constraint with uplift modeling”, arXiv preprint arXiv:2408.11623.
 - [13] X5 Retail Group, (2019), “X5 RetailHero uplift modeling contest data”, RetailHero Hackathon, Open Data Science, https://ods.ai/competitions/x5-retailhero-uplift-modeling/data.
 - [14] Rzepakowski, P. and Jaroszewicz, S., (2012), “Decision trees for uplift modeling with single and multiple treatments”, Knowledge and Information Systems, Vol.32, No.2, pp.303-327.
-- [15] Temelcan Ergenecosar, G. and Kocken, H.G., et al., (2026), “Solution to the single parametric linear programming problems via simplex-based algorithms: handling the uncertainties in costs, left or right-hand sides”, Croatian Operational Research Review, Vol.17, No.1, pp.29-40.
-- [16] Friedman, J.H., (2001), “Greedy function approximation: A gradient boosting machine”, The Annals of Statistics, Vol.29, No.5, pp.1189-1232.
-- [17] Cawley, G.C. and Talbot, N.L.C., (2010), “On over-fitting in model selection and subsequent selection bias in performance evaluation”, Journal of Machine Learning Research, Vol.11, pp.2079-2107.
-- [18] Fook Chong, S. and Choo, R., (2011), “Introduction to bootstrap”, Proceedings of Singapore Healthcare, Vol.20, No.3, pp.236-240.
+- [15] Kellerer, H. and Pferschy, U., et al., (2004), “Knapsack Problems”, Springer, Berlin, Heidelberg.
+- [16] Bertsimas, D. and Tsitsiklis, J.N., (1997), “Introduction to Linear Optimization”, Athena Scientific, Belmont, MA.
+- [17] Temelcan Ergenecosar, G. and Kocken, H.G., et al., (2026), “Solution to the single parametric linear programming problems via simplex-based algorithms: handling the uncertainties in costs, left or right-hand sides”, Croatian Operational Research Review, Vol.17, No.1, pp.29-40.
+- [18] Friedman, J.H., (2001), “Greedy function approximation: A gradient boosting machine”, The Annals of Statistics, Vol.29, No.5, pp.1189-1232.
+- [19] Cawley, G.C. and Talbot, N.L.C., (2010), “On over-fitting in model selection and subsequent selection bias in performance evaluation”, Journal of Machine Learning Research, Vol.11, pp.2079-2107.
+- [20] Fook Chong, S. and Choo, R., (2011), “Introduction to bootstrap”, Proceedings of Singapore Healthcare, Vol.20, No.3, pp.236-240.
