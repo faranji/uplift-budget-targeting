@@ -112,7 +112,7 @@ Steps 01 to 08 are the modeling part. Steps 09 and 11 only need `data/test_score
 
 **Data.** 200,039 customers from one campaign experiment: `treatment_flg` (communication sent or not), `target` (purchase afterwards), age, gender, card dates, and 45.8 million rows of purchase history from before the campaign. Control customers bought at a rate of 60.33% and treated customers at 63.65%, an average effect of +3.32 percentage points (95% CI 2.90 to 3.75).
 
-- Treatment share is 0.500 and the covariates are balanced between the groups. A classifier that predicts the treatment from the covariates reaches an AUC of about 0.52. The signal comes from `first_redeem_date` alone, so **that column is not used as a feature**.
+- Treatment share is 0.500 and the covariates are balanced between the groups. A classifier that predicts the treatment from the covariates reaches an AUC of 0.519 (0.5 means no signal). The signal comes from the redeem-date variable alone (AUC 0.521 by itself; 0.497 without it), so **`first_redeem_date` is not used as a feature**.
 - Age is valid only between 18 and 90. Missing or implausible ages are set to missing.
 - The documentation of the data does not state the channel, the purchase window or how customers were assigned to the groups, so randomization is checked empirically and reported as a limitation.
 - Costs and values are not in the data. The contact cost (2) and the value of a purchase (100) are explicit assumptions and are varied in the sensitivity analysis.
@@ -186,9 +186,7 @@ Same list and numbering as in the thesis.
 - [12] Sun, Z. and Yang, H., et al., (2024), “End-to-end cost-effective incentive recommendation under budget constraint with uplift modeling”, arXiv preprint arXiv:2408.11623.
 - [13] X5 Retail Group, (2019), “X5 RetailHero uplift modeling contest data”, RetailHero Hackathon, Open Data Science, https://ods.ai/competitions/x5-retailhero-uplift-modeling/data.
 - [14] Rzepakowski, P. and Jaroszewicz, S., (2012), “Decision trees for uplift modeling with single and multiple treatments”, Knowledge and Information Systems, Vol.32, No.2, pp.303-327.
-- [15] Kellerer, H. and Pferschy, U., et al., (2004), “Knapsack Problems”, Springer, Berlin, Heidelberg.
-- [16] Bertsimas, D. and Tsitsiklis, J.N., (1997), “Introduction to Linear Optimization”, Athena Scientific, Belmont, MA.
-- [17] Temelcan Ergenecosar, G. and Kocken, H.G., et al., (2026), “Solution to the single parametric linear programming problems via simplex-based algorithms: handling the uncertainties in costs, left or right-hand sides”, Croatian Operational Research Review, Vol.17, No.1, pp.29-40.
-- [18] Friedman, J.H., (2001), “Greedy function approximation: A gradient boosting machine”, The Annals of Statistics, Vol.29, No.5, pp.1189-1232.
-- [19] Cawley, G.C. and Talbot, N.L.C., (2010), “On over-fitting in model selection and subsequent selection bias in performance evaluation”, Journal of Machine Learning Research, Vol.11, pp.2079-2107.
-- [20] Fook Chong, S. and Choo, R., (2011), “Introduction to bootstrap”, Proceedings of Singapore Healthcare, Vol.20, No.3, pp.236-240.
+- [15] Temelcan Ergenecosar, G. and Kocken, H.G., et al., (2026), “Solution to the single parametric linear programming problems via simplex-based algorithms: handling the uncertainties in costs, left or right-hand sides”, Croatian Operational Research Review, Vol.17, No.1, pp.29-40.
+- [16] Friedman, J.H., (2001), “Greedy function approximation: A gradient boosting machine”, The Annals of Statistics, Vol.29, No.5, pp.1189-1232.
+- [17] Cawley, G.C. and Talbot, N.L.C., (2010), “On over-fitting in model selection and subsequent selection bias in performance evaluation”, Journal of Machine Learning Research, Vol.11, pp.2079-2107.
+- [18] Fook Chong, S. and Choo, R., (2011), “Introduction to bootstrap”, Proceedings of Singapore Healthcare, Vol.20, No.3, pp.236-240.

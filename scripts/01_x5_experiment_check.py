@@ -183,7 +183,7 @@ print(pd.Series(smd).round(3).to_string())
 # 3b. Can a model guess who received the communication from the customer variables?
 #     If assignment was random, nothing can predict it: AUC = 0.5 (a coin flip).
 #     AUC is computed on predictions for customers the model has NOT seen (3-fold cross-validation).
-#     Result we obtained: AUC = 0.518 with all variables. A single-variable check shows where this
+#     Result we obtained: AUC = 0.519 with all variables, 0.497 without card_redeem_days. A single-variable check shows where this
 #     small signal comes from: first_redeem_date alone. Because of this we do NOT use first_redeem_date
 #     as a model input later (whether and when a customer redeemed points may itself depend on the
 #     communication, so it is not a clean "before the campaign" variable).

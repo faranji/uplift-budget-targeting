@@ -66,7 +66,7 @@ print(f"Largest |SMD|: {balance['smd'].abs().max():.4f}")
 #     customers the model has not seen).
 # 2b. One variable at a time: AUC of the variable itself as a score (no model). Values are shown
 #     as max(AUC, 1 - AUC), so 0.5 means no signal and larger means a stronger signal.
-# HOW TO READ: step 01 found AUC = 0.518 and traced it to first_redeem_date, which is not used.
+# HOW TO READ: step 01 found AUC = 0.519 and traced it to first_redeem_date, which is not used.
 # With the variables used here the AUC should be close to 0.5 (for example below 0.53). A single
 # variable far from 0.5 would need an explanation before it is used as a model input.
 print("\n=== 2a. All variables together: can a model guess who was treated? (0.5 = no) ===")
