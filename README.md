@@ -170,26 +170,25 @@ An earlier project, [causal-crm-uplift-modeling](https://github.com/faranji/caus
 
 ## 9. References
 
-- Ascarza, E. (2018). Retention futility: Targeting high-risk customers might be ineffective. *Journal of Marketing Research*, 55(1), 80–98.
-- Bertsimas, D., & Tsitsiklis, J. N. (1997). *Introduction to Linear Optimization*. Athena Scientific.
-- Bokelmann, B., & Lessmann, S. (2022). Improving uplift model evaluation on RCT data. arXiv:2210.02152.
-- Devriendt, F., Moldovan, D., & Verbeke, W. (2018). A literature survey and experimental evaluation of the state-of-the-art in uplift modeling. *Big Data*, 6(1), 13–41.
-- Diemert, E., Betlei, A., et al. (2021). A large scale benchmark for individual treatment effect prediction and uplift modeling. arXiv:2111.10106.
-- Goldenberg, D., Albert, J., et al. (2020). Free lunch! Retrospective uplift modeling for dynamic promotions recommendation within ROI constraints. *RecSys 2020*, 486–491.
-- Gutierrez, P., & Gérardy, J.-Y. (2017). Causal inference and uplift modeling: A review of the literature. *JMLR: Workshop and Conference Proceedings*, 67, 1–13.
-- Hillstrom, K. (2008). The MineThatData e-mail analytics and data mining challenge. MineThatData blog.
-- Hitsch, G. J., Misra, S., & Zhang, W. (2024). Heterogeneous treatment effects and optimal targeting policy evaluation. *Quantitative Marketing and Economics*, 22(2), 115–168.
-- Jaśkowski, M., & Jaroszewicz, S. (2012). Uplift modeling for clinical trial data. *ICML Workshop on Clinical Data Analysis*.
-- Künzel, S. R., Sekhon, J. S., Bickel, P. J., & Yu, B. (2019). Metalearners for estimating heterogeneous treatment effects using machine learning. *PNAS*, 116(10), 4156–4165.
-- Panagopoulos, G., Malitesta, D., et al. (2024). Uplift modeling under limited supervision. arXiv:2403.19289.
-- Radcliffe, N. J. (2007). Using control groups to target on predicted lift. *Direct Marketing Analytics Journal*.
-- Rubin, D. B. (1974). Estimating causal effects of treatments in randomized and nonrandomized studies. *Journal of Educational Psychology*, 66(5), 688–701.
-- Rzepakowski, P., & Jaroszewicz, S. (2012). Decision trees for uplift modeling with single and multiple treatments. *Knowledge and Information Systems*, 32(2), 303–327.
-- Sun, Z., Yang, H., et al. (2024). End-to-end cost-effective incentive recommendation under budget constraint with uplift modeling. arXiv:2408.11623.
-- Temelcan Ergenecosar, G., Kocken, H. G., Albayrak, I., & Sivri, M. (2026). Solution to the single parametric linear programming problems via simplex-based algorithms: handling the uncertainties in costs, left or right-hand sides. *Croatian Operational Research Review*, 17(1), 29–40.
-- Verbeke, W., Dejaeger, K., Martens, D., Hur, J., & Baesens, B. (2012). New insights into churn prediction in the telecommunication sector: A profit driven data mining approach. *European Journal of Operational Research*, 218(1), 211–229.
-- Wager, S., & Athey, S. (2018). Estimation and inference of heterogeneous treatment effects using random forests. *Journal of the American Statistical Association*, 113(523), 1228–1242.
-- X5 Retail Group (2019). X5 RetailHero uplift modeling contest data. RetailHero Hackathon, Open Data Science.
-- Zhao, Z., & Harinen, T. (2019). Uplift modeling for multiple treatments with cost optimization. *IEEE DSAA 2019*. arXiv:1908.05372.
+Same list and numbering as in the thesis.
 
-This list contains the sources behind the design of the code. The full reference list is in the thesis.
+- [1] Gutierrez, P. and Gérardy, J.-Y., (2017), “Causal inference and uplift modelling: A review of the literature”, Proceedings of The 3rd International Conference on Predictive Applications and APIs, Proceedings of Machine Learning Research, Vol.67, pp.1-13.
+- [2] Ascarza, E., (2018), “Retention futility: Targeting high-risk customers might be ineffective”, Journal of Marketing Research, Vol.55, No.1, pp.80-98.
+- [3] Radcliffe, N.J. and Surry, P.D., (2011), “Real-world uplift modelling with significance-based uplift trees”, Portrait Technical Report TR-2011-1, Stochastic Solutions White Paper, Stochastic Solutions Limited, Edinburgh, pp.1-33.
+- [4] Rubin, D.B., (1974), “Estimating causal effects of treatments in randomized and nonrandomized studies”, Journal of Educational Psychology, Vol.66, No.5, pp.688-701.
+- [5] Jaśkowski, M. and Jaroszewicz, S., (2012), “Uplift modeling for clinical trial data”, ICML 2012 Workshop on Machine Learning for Clinical Data Analysis, Edinburgh.
+- [6] Künzel, S.R. and Sekhon, J.S., et al., (2019), “Metalearners for estimating heterogeneous treatment effects using machine learning”, Proceedings of the National Academy of Sciences, Vol.116, No.10, pp.4156-4165.
+- [7] Wager, S. and Athey, S., (2018), “Estimation and inference of heterogeneous treatment effects using random forests”, Journal of the American Statistical Association, Vol.113, No.523, pp.1228-1242.
+- [8] Verbeke, W. and Dejaeger, K., et al., (2012), “New insights into churn prediction in the telecommunication sector: A profit driven data mining approach”, European Journal of Operational Research, Vol.218, No.1, pp.211-229.
+- [9] Hitsch, G.J. and Misra, S., et al., (2024), “Heterogeneous treatment effects and optimal targeting policy evaluation”, Quantitative Marketing and Economics, Vol.22, No.2, pp.115-168.
+- [10] Zhao, Z. and Harinen, T., (2019), “Uplift modeling for multiple treatments with cost optimization”, 2019 IEEE International Conference on Data Science and Advanced Analytics (DSAA), arXiv:1908.05372.
+- [11] Goldenberg, D. and Albert, J., et al., (2020), “Free lunch! Retrospective uplift modeling for dynamic promotions recommendation within ROI constraints”, 14th ACM Conference on Recommender Systems (RecSys 2020), pp.486-491.
+- [12] Sun, Z. and Yang, H., et al., (2024), “End-to-end cost-effective incentive recommendation under budget constraint with uplift modeling”, arXiv preprint arXiv:2408.11623.
+- [13] X5 Retail Group, (2019), “X5 RetailHero uplift modeling contest data”, RetailHero Hackathon, Open Data Science, https://ods.ai/competitions/x5-retailhero-uplift-modeling/data.
+- [14] Rzepakowski, P. and Jaroszewicz, S., (2012), “Decision trees for uplift modeling with single and multiple treatments”, Knowledge and Information Systems, Vol.32, No.2, pp.303-327.
+- [15] Kellerer, H. and Pferschy, U., et al., (2004), “Knapsack Problems”, Springer, Berlin, Heidelberg.
+- [16] Bertsimas, D. and Tsitsiklis, J.N., (1997), “Introduction to Linear Optimization”, Athena Scientific, Belmont, MA.
+- [17] Temelcan Ergenecosar, G. and Kocken, H.G., et al., (2026), “Solution to the single parametric linear programming problems via simplex-based algorithms: handling the uncertainties in costs, left or right-hand sides”, Croatian Operational Research Review, Vol.17, No.1, pp.29-40.
+- [18] Friedman, J.H., (2001), “Greedy function approximation: A gradient boosting machine”, The Annals of Statistics, Vol.29, No.5, pp.1189-1232.
+- [19] Cawley, G.C. and Talbot, N.L.C., (2010), “On over-fitting in model selection and subsequent selection bias in performance evaluation”, Journal of Machine Learning Research, Vol.11, pp.2079-2107.
+- [20] Fook Chong, S. and Choo, R., (2011), “Introduction to bootstrap”, Proceedings of Singapore Healthcare, Vol.20, No.3, pp.236-240.
