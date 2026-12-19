@@ -4,7 +4,7 @@ Whom should a marketing campaign contact when the budget is limited? This projec
 
 **Thesis title:** An Uplift Modeling and Linear Programming-Based Approach for Optimal Customer Selection under Budget Constraints in Marketing Campaigns
 
-Senior graduation project, Mathematical Engineering, Yıldız Technical University (YTÜ). Author: Simanur Hattapoğlu. Advisor: Prof. Dr. İnci Albayrak.
+Senior design project, Mathematical Engineering, Yıldız Technical University (YTÜ). Author: Simanur Hattapoğlu. Advisor: Prof. Dr. İnci Albayrak.
 
 **Status (December 2026):** the whole pipeline is implemented and has been run on the X5 RetailHero data (steps 01 to 11 below). The result tables are in `reports/tables/` and the figures in `reports/figures/`.
 
