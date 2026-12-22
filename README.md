@@ -20,7 +20,7 @@ Uplift modeling estimates the individual treatment effect
 uplift(x) = P(Y = 1 | X = x, treated) - P(Y = 1 | X = x, control)
 ```
 
-from data in which a control group received no communication. Given these estimates, a firm still has to decide whom to contact under a limited budget, and the best decision depends on parameters (budget, contact cost, value of a purchase) that are uncertain in practice. This project connects the estimation step and the decision step.
+from data in which a control group received no communication. Given these estimates, a company still has to decide whom to contact under a limited budget, and the best decision depends on parameters (budget, contact cost, value of a purchase) that are uncertain in practice. This project connects the estimation step and the decision step.
 
 The effect is also not the same for everyone. In the X5 data, 60.3% of the customers who received no communication bought anyway, and the communication raised the purchase rate by 3.3 percentage points on average. The effect grows with age:
 
@@ -164,7 +164,6 @@ It is solved with SciPy `linprog` (HiGHS). With only the budget constraint, the 
 | Gutierrez & Gérardy (2017) | Reviews causal inference and uplift modeling; compares approaches on simulated data with a single split and no costs. | Real campaign data, tuned models, nested cross-validation, and a decision layer with costs and a budget. |
 | Verbeke et al. (2012) | Profit-driven evaluation of churn models (maximum profit criterion), targeting by churn probability. | Targets by *incremental* effect, and optimizes the whole selected set under a budget instead of choosing a single cut-off. |
 | Zhao & Harinen (2019); Goldenberg et al. (2020); Sun et al. (2024) | Allocation of treatments under costs, ROI or budget limits (several treatments, knapsack and ILP formulations). | An open, reproducible pipeline on a public data set, and a sensitivity analysis of the decision with respect to the budget, the cost and the value of a purchase. |
-| Temelcan Ergenecosar et al. (2026) | Simplex-based algorithms for parametric linear programs (uncertain costs, left- or right-hand sides). | Applies parametric LP ideas (right-hand-side budget, shadow price) to the customer selection problem. |
 
 An earlier project, [causal-crm-uplift-modeling](https://github.com/faranji/causal-crm-uplift-modeling), built a three-arm two-model pipeline on the Hillstrom e-mail data (single 70/30 split, Qini curves, `visit` as the outcome). This thesis changes both the data and the question: from "can customers be ranked by uplift?" to "which customers should a limited budget buy, and how stable is that decision?". My first exploration on Hillstrom is kept in [`archive/`](archive/) for reference only.
 
@@ -181,14 +180,13 @@ Same list and numbering as in the thesis.
 - [7] Wager, S. and Athey, S., (2018), “Estimation and inference of heterogeneous treatment effects using random forests”, Journal of the American Statistical Association, Vol.113, No.523, pp.1228-1242.
 - [8] Verbeke, W. and Dejaeger, K., et al., (2012), “New insights into churn prediction in the telecommunication sector: A profit driven data mining approach”, European Journal of Operational Research, Vol.218, No.1, pp.211-229.
 - [9] Hitsch, G.J. and Misra, S., et al., (2024), “Heterogeneous treatment effects and optimal targeting policy evaluation”, Quantitative Marketing and Economics, Vol.22, No.2, pp.115-168.
-- [10] Zhao, Z. and Harinen, T., (2019), “Uplift modeling for multiple treatments with cost optimization”, 2019 IEEE International Conference on Data Science and Advanced Analytics (DSAA), arXiv:1908.05372.
+- [10] Zhao, Z. and Harinen, T., (2019), “Uplift modeling for multiple treatments with cost optimization”, 2019 IEEE International Conference on Data Science and Advanced Analytics (DSAA), pp.422-431, arXiv:1908.05372.
 - [11] Goldenberg, D. and Albert, J., et al., (2020), “Free lunch! Retrospective uplift modeling for dynamic promotions recommendation within ROI constraints”, 14th ACM Conference on Recommender Systems (RecSys 2020), pp.486-491.
-- [12] Sun, Z. and Yang, H., et al., (2024), “End-to-end cost-effective incentive recommendation under budget constraint with uplift modeling”, arXiv preprint arXiv:2408.11623.
+- [12] Sun, Z. and Yang, H., et al., (2024), “End-to-end cost-effective incentive recommendation under budget constraint with uplift modeling”, 18th ACM Conference on Recommender Systems (RecSys 2024), pp.560-569, arXiv:2408.11623.
 - [13] X5 Retail Group, (2019), “X5 RetailHero uplift modeling contest data”, RetailHero Hackathon, Open Data Science, https://ods.ai/competitions/x5-retailhero-uplift-modeling/data.
 - [14] Rzepakowski, P. and Jaroszewicz, S., (2012), “Decision trees for uplift modeling with single and multiple treatments”, Knowledge and Information Systems, Vol.32, No.2, pp.303-327.
 - [15] Martello, S. and Toth, P., (1990), “Knapsack Problems: Algorithms and Computer Implementations”, John Wiley & Sons, Chichester.
 - [16] Bertsimas, D. and Tsitsiklis, J.N., (1997), “Introduction to Linear Optimization”, Athena Scientific, Belmont, MA.
-- [17] Temelcan Ergenecosar, G. and Kocken, H.G., et al., (2026), “Solution to the single parametric linear programming problems via simplex-based algorithms: handling the uncertainties in costs, left or right-hand sides”, Croatian Operational Research Review, Vol.17, No.1, pp.29-40.
-- [18] Friedman, J.H., (2001), “Greedy function approximation: A gradient boosting machine”, The Annals of Statistics, Vol.29, No.5, pp.1189-1232.
-- [19] Cawley, G.C. and Talbot, N.L.C., (2010), “On over-fitting in model selection and subsequent selection bias in performance evaluation”, Journal of Machine Learning Research, Vol.11, pp.2079-2107.
-- [20] Fook Chong, S. and Choo, R., (2011), “Introduction to bootstrap”, Proceedings of Singapore Healthcare, Vol.20, No.3, pp.236-240.
+- [17] Friedman, J.H., (2001), “Greedy function approximation: A gradient boosting machine”, The Annals of Statistics, Vol.29, No.5, pp.1189-1232.
+- [18] Cawley, G.C. and Talbot, N.L.C., (2010), “On over-fitting in model selection and subsequent selection bias in performance evaluation”, Journal of Machine Learning Research, Vol.11, pp.2079-2107.
+- [19] Fook Chong, S. and Choo, R., (2011), “Introduction to bootstrap”, Proceedings of Singapore Healthcare, Vol.20, No.3, pp.236-240.
